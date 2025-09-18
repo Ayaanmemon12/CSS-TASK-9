@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Combinators</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Understanding CSS Combinators</h1>
+        <p>This page demonstrates the four main types of CSS combinators with examples.</p>
+    </header>
+
+    <main>
+        <section id="descendant-combinator">
+            <h2>1. Descendant Combinator (space)</h2>
+            <div class="container">
+                <p>This paragraph is a descendant of the div.</p>
+                <span>
+                    <p>This paragraph is also a descendant, but it's nested deeper.</p>
+                </span>
+            </div>
+            <p>This paragraph is outside the div.</p>
+        </section>
+
+        <section id="child-combinator">
+            <h2>2. Child Combinator (>)</h2>
+            <ul>
+                <li>List Item 1 (Direct child)</li>
+                <li>List Item 2 (Direct child)</li>
+                <li class="nested-li">
+                    <ul>
+                        <li>Nested List Item 1 (Not a direct child of the main ul)</li>
+                    </ul>
+                </li>
+            </ul>
+            <p>This is a paragraph.</p>
+        </section>
+
+        <section id="adjacent-combinator">
+            <h2>3. Adjacent Sibling Combinator (+)</h2>
+            <h3>An h3 element</h3>
+            <p>This paragraph is the immediate sibling of the h3.</p>
+            <p>This paragraph is a sibling, but not an immediate one.</p>
+            <div>A div element</div>
+        </section>
+
+        <section id="general-combinator">
+            <h2>4. General Sibling Combinator (~)</h2>
+            <h3>Another h3 element</h3>
+            <p>This is a sibling paragraph.</p>
+            <div>Another div element</div>
+            <p>This is also a sibling paragraph.</p>
+        </section>
+    </main>
+
+</body>
+</html>
